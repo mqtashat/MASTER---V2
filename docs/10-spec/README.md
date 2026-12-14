@@ -19,6 +19,7 @@
 | [11-goals-commissions-permissions.md](11-goals-commissions-permissions.md) | الأهداف والعمولات والصلاحيات | 2 |
 | [12-maps.md](12-maps.md) | الخرائط والمواقع ومقارنة الفترات | 4 |
 | [13-integration-and-performance.md](13-integration-and-performance.md) | مراجعة التكامل والأداء | — |
+| [14-supervisor-v1.1.md](14-supervisor-v1.1.md) | بوابة المشرف MASTER V1.1 وP22: الدقة المالية، الواجهة، الزيارات والمواقع والملاحظات | 2026-12-14 |
 
 ## ترتيب الأولوية عند التعارض
 
